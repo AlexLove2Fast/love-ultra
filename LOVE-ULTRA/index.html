@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LOVE ULTRA</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <video
+            class="logo"
+            autoplay
+            loop
+            muted
+            playsinline
+            aria-label="LOVE ULTRA">
+
+            <source src="assets/logo2.mp4" type="video/mp4">
+
+        </video>
+
+    </header>
+
+
+    <main class="contenedor">
+
+        <section class="panel">
+
+            <h1>Envía un mensaje especial</h1>
+
+            <p class="descripcion">
+                Escribe tu nombre, escribe el correo de la persona, elige un color y crea tu carta.
+            </p>
+
+
+            <div class="campo">
+
+                <label for="nombre">
+                    Tu nombre
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    maxlength="13"
+                    placeholder="Escribe tu nombre"
+                    autocomplete="off"
+                >
+
+                <div class="contador">
+                    <span id="contador">0</span>/13
+                </div>
+
+            </div>
+
+
+            <div class="campo">
+
+                <label for="correo">
+                    Correo de la persona
+                </label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    placeholder="ejemplo@gmail.com"
+                    autocomplete="email"
+                >
+
+            </div>
+
+
+            <div class="campo">
+
+                <label>
+                    Elige un color
+                </label>
+
+                <div class="colores">
+
+                    <button type="button" class="color rojo" data-color="rojo" aria-label="Rojo"></button>
+
+                    <button type="button" class="color naranja" data-color="naranja" aria-label="Naranja"></button>
+
+                    <button type="button" class="color amarillo" data-color="amarillo" aria-label="Amarillo"></button>
+
+                    <button type="button" class="color verde" data-color="verde" aria-label="Verde"></button>
+
+                    <button type="button" class="color azul-claro" data-color="azul-claro" aria-label="Azul claro"></button>
+
+                    <button type="button" class="color azul" data-color="azul" aria-label="Azul"></button>
+
+                    <button type="button" class="color morado" data-color="morado" aria-label="Morado"></button>
+
+                    <button type="button" class="color rosa" data-color="rosa" aria-label="Rosa"></button>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="button"
+                id="botonEnviar"
+                class="boton-enviar">
+
+                ENVIAR MENSAJE <3
+
+            </button>
+
+        </section>
+
+
+        <section class="vista-previa">
+
+            <h2>Vista previa</h2>
+
+            <div class="tarjeta">
+
+                <img
+                    id="imagenTarjeta"
+                    src="assets/cartas/amarillo.png"
+                    alt="Vista previa de la tarjeta"
+                >
+
+                <div class="nombre-contenedor">
+
+                    <div
+                        id="nombreTarjeta"
+                        class="nombre-tarjeta">
+                        TU NOMBRE
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

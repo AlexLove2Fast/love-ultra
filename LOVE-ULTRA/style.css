@@ -1,0 +1,425 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #111111;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+.encabezado {
+    width: 100%;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.logo {
+    width: 220px;
+    max-width: 70%;
+    height: auto;
+}
+
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+
+.contenedor {
+    width: min(1200px, 92%);
+    margin: 20px auto 60px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+
+    align-items: start;
+}
+
+
+/* =========================
+   PANEL
+========================= */
+
+.panel {
+    padding: 30px;
+    border-radius: 20px;
+    background: #f7f7f7;
+}
+
+
+.panel h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+
+.descripcion {
+    color: #666666;
+    margin-bottom: 35px;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   CAMPOS
+========================= */
+
+.campo {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+
+.campo input {
+    width: 100%;
+    padding: 15px 16px;
+
+    border: 2px solid #dddddd;
+    border-radius: 10px;
+
+    font-size: 16px;
+    outline: none;
+
+    transition: border-color 0.2s;
+}
+
+
+.campo input:focus {
+    border-color: #111111;
+}
+
+
+.contador {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+
+    font-size: 12px;
+    color: #888888;
+}
+
+
+/* =========================
+   COLORES
+========================= */
+
+.colores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+.color {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+    border: 3px solid transparent;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s,
+        border-color 0.2s;
+}
+
+
+.color:hover {
+    transform: scale(1.1);
+}
+
+
+.color.seleccionado {
+    border-color: #111111;
+    transform: scale(1.1);
+}
+
+
+.rojo {
+    background: #ff3030;
+}
+
+
+.naranja {
+    background: #ff7614;
+}
+
+
+.amarillo {
+    background: #ffd21c;
+}
+
+
+.verde {
+    background: #38c85a;
+}
+
+
+.azul-claro {
+    background: #42bdf5;
+}
+
+
+.azul {
+    background: #1262c9;
+}
+
+
+.morado {
+    background: #b524df;
+}
+
+
+.rosa {
+    background: #f36cae;
+}
+
+
+/* =========================
+   BOTÓN
+========================= */
+
+.boton-enviar {
+    width: 100%;
+
+    padding: 17px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #111111;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s,
+        opacity 0.2s;
+}
+
+
+.boton-enviar:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+
+/* =========================
+   VISTA PREVIA
+========================= */
+
+.vista-previa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.vista-previa h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+
+.tarjeta {
+    position: relative;
+
+    width: min(100%, 500px);
+
+    overflow: hidden;
+
+    background: white;
+
+    container-type: inline-size;
+}
+
+
+.tarjeta img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+}
+
+
+/* =========================
+   NOMBRE SOBRE LA TARJETA
+========================= */
+
+.nombre-contenedor {
+    position: absolute;
+
+    left: 19.42%;
+    top: 34.4%;
+
+    width: 69%;
+    height: 52px;
+
+    overflow: visible;
+}
+
+
+.nombre-tarjeta {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+
+    font-size: clamp(20px, 10.8cqw, 54px);
+    line-height: 1;
+
+    white-space: nowrap;
+
+    color: #000000;
+
+    text-align: left;
+
+    transform-origin: left top;
+}
+
+
+/* =========================
+   CORREO
+========================= */
+
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .encabezado {
+        padding: 22px 15px;
+    }
+
+    .logo {
+        width: 180px;
+    }
+
+    .contenedor {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin-top: 10px;
+    }
+
+    .panel {
+        padding: 22px;
+        border-radius: 18px;
+    }
+
+    .panel h1 {
+        font-size: 27px;
+    }
+
+    .descripcion {
+        font-size: 15px;
+        margin-bottom: 28px;
+    }
+
+    .campo {
+        margin-bottom: 24px;
+    }
+
+    .campo input {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    .color {
+        width: 40px;
+        height: 40px;
+    }
+
+    .vista-previa h2 {
+        font-size: 24px;
+    }
+
+    .tarjeta {
+        width: 90%;
+        max-width: 430px;
+    }
+
+    .boton-enviar {
+        padding: 16px;
+        font-size: 15px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .encabezado {
+        padding-top: 18px;
+    }
+
+    .logo {
+        width: 155px;
+    }
+
+    .contenedor {
+        width: 94%;
+        gap: 30px;
+    }
+
+    .panel {
+        padding: 19px;
+    }
+
+    .panel h1 {
+        font-size: 24px;
+    }
+
+    .descripcion {
+        font-size: 14px;
+    }
+
+    .campo label {
+        font-size: 15px;
+    }
+
+    .colores {
+        gap: 10px;
+    }
+
+    .color {
+        width: 38px;
+        height: 38px;
+    }
+
+    .tarjeta {
+        width: 94%;
+    }
+}
